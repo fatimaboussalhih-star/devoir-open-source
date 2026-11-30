@@ -1,57 +1,63 @@
-<svg viewBox="0 0 760 380" role="img" aria-label="Taux d'hospitalisation AVX-7 vs soins standard, globalement puis par risque initial" style="width:100%;max-width:880px;display:block;margin:auto;font-family:Arial,Helvetica,sans-serif">
-  <!-- Grille et axe Y -->
-  <g stroke="#dbe5e9" stroke-width="1">
-    <line x1="70" y1="320" x2="730" y2="320"/>
-    <line x1="70" y1="250" x2="730" y2="250"/>
-    <line x1="70" y1="180" x2="730" y2="180"/>
-    <line x1="70" y1="110" x2="730" y2="110"/>
-    <line x1="70" y1="40"  x2="730" y2="40"/>
-  </g>
-  <g fill="#617382" font-size="12" text-anchor="end">
-    <text x="62" y="324">0 %</text>
-    <text x="62" y="254">20 %</text>
-    <text x="62" y="184">40 %</text>
-    <text x="62" y="114">60 %</text>
-    <text x="62" y="44">80 %</text>
-  </g>
+<figure class="final-graph">
+<svg viewBox="0 0 760 440" role="img" aria-label="Hospitalization rates within each risk group" style="width:100%;max-width:880px;display:block;margin:auto;font-family:Arial,Helvetica,sans-serif;background:#fff">
+  <rect width="760" height="440" fill="#ffffff"/>
+  <text x="400" y="35" font-size="16" fill="#222" text-anchor="middle">Hospitalization rates within each risk group</text>
+  <rect x="80" y="50" width="640" height="310" fill="none" stroke="#222" stroke-width="1"/>
 
-  <!-- Légende -->
-  <rect x="250" y="8" width="14" height="14" fill="#237892"/>
-  <text x="270" y="20" font-size="13" fill="#253b4d">AVX-7</text>
-  <rect x="340" y="8" width="14" height="14" fill="#bd6b3b"/>
-  <text x="360" y="20" font-size="13" fill="#253b4d">Soins standard</text>
+  <g stroke="#222" stroke-width="1">
+    <line x1="74" y1="360"   x2="80" y2="360"/>
+    <line x1="74" y1="315.7" x2="80" y2="315.7"/>
+    <line x1="74" y1="271.4" x2="80" y2="271.4"/>
+    <line x1="74" y1="227.1" x2="80" y2="227.1"/>
+    <line x1="74" y1="182.9" x2="80" y2="182.9"/>
+    <line x1="74" y1="138.6" x2="80" y2="138.6"/>
+    <line x1="74" y1="94.3"  x2="80" y2="94.3"/>
+    <line x1="74" y1="50"    x2="80" y2="50"/>
+  </g>
+  <g font-size="12" fill="#222" text-anchor="end">
+    <text x="68" y="364">0</text>
+    <text x="68" y="320">10</text>
+    <text x="68" y="275.4">20</text>
+    <text x="68" y="231">30</text>
+    <text x="68" y="187">40</text>
+    <text x="68" y="142.6">50</text>
+    <text x="68" y="98">60</text>
+    <text x="68" y="54">70</text>
+  </g>
+  <text x="25" y="205" font-size="13" fill="#222" text-anchor="middle" transform="rotate(-90 25 205)">Hospitalization rate (%)</text>
 
-  <!-- Global -->
-  <rect x="92"  y="211.85" width="55" height="108.15" fill="#237892"/>
-  <rect x="158" y="265.05" width="55" height="54.95"  fill="#bd6b3b"/>
-  <!-- Risque faible -->
-  <rect x="257" y="310.9"  width="55" height="9.1"    fill="#237892"/>
-  <rect x="323" y="288.15" width="55" height="31.85"  fill="#bd6b3b"/>
-  <!-- Risque modéré -->
-  <rect x="422" y="262.25" width="55" height="57.75"  fill="#237892"/>
-  <rect x="488" y="218.15" width="55" height="101.85" fill="#bd6b3b"/>
-  <!-- Risque élevé -->
-  <rect x="587" y="140.45" width="55" height="179.55" fill="#237892"/>
-  <rect x="653" y="79.9"   width="55" height="240.1"  fill="#bd6b3b"/>
+  <!-- Barres : Standard care (bleu) / AVX-7 (orange) -->
+  <rect x="106.7" y="319.7" width="80" height="40.3"  fill="#3a86c8"/>
+  <rect x="186.7" y="348.5" width="80" height="11.5"  fill="#e8a21d"/>
+  <rect x="320"   y="231.1" width="80" height="128.9" fill="#3a86c8"/>
+  <rect x="400"   y="286.9" width="80" height="73.1"  fill="#e8a21d"/>
+  <rect x="533.3" y="56.2"  width="80" height="303.8" fill="#3a86c8"/>
+  <rect x="613.3" y="132.8" width="80" height="227.2" fill="#e8a21d"/>
 
   <!-- Valeurs -->
-  <g font-size="12" font-weight="700" fill="#253b4d" text-anchor="middle">
-    <text x="119.5" y="205">30.9%</text>
-    <text x="185.5" y="259">15.7%</text>
-    <text x="284.5" y="304">2.6%</text>
-    <text x="350.5" y="282">9.1%</text>
-    <text x="449.5" y="256">16.5%</text>
-    <text x="515.5" y="212">29.1%</text>
-    <text x="614.5" y="134">51.3%</text>
-    <text x="680.5" y="74">68.6%</text>
+  <g font-size="12" font-weight="700" fill="#222" text-anchor="middle">
+    <text x="146.7" y="314">9.1</text>
+    <text x="226.7" y="343">2.6</text>
+    <text x="360"   y="225">29.1</text>
+    <text x="440"   y="281">16.5</text>
+    <text x="573.3" y="76" fill="#fff">68.6</text>
+    <text x="653.3" y="127">51.3</text>
   </g>
 
-  <!-- Catégories -->
-  <g font-size="13" fill="#15324b" font-weight="700" text-anchor="middle">
-    <text x="152.5" y="345">Tous patients</text>
-    <text x="317.5" y="345">Risque faible</text>
-    <text x="482.5" y="345">Risque modéré</text>
-    <text x="647.5" y="345">Risque élevé</text>
+  <g font-size="13" fill="#222" text-anchor="middle">
+    <text x="186.7" y="380">Low</text>
+    <text x="400"   y="380">Moderate</text>
+    <text x="613.3" y="380">High</text>
   </g>
-  <text x="400" y="370" font-size="12" fill="#617382" text-anchor="middle">Taux d'hospitalisation (%)</text>
+  <text x="400" y="405" font-size="13" fill="#222" text-anchor="middle">Baseline risk</text>
+
+  <!-- Légende -->
+  <rect x="92" y="60" width="150" height="62" fill="#fff" fill-opacity="0.85" stroke="#ccc" rx="3"/>
+  <text x="102" y="78" font-size="12" fill="#222">treatment</text>
+  <rect x="102" y="87" width="26" height="10" fill="#3a86c8"/>
+  <text x="136" y="96" font-size="12" fill="#222">Standard care</text>
+  <rect x="102" y="104" width="26" height="10" fill="#e8a21d"/>
+  <text x="136" y="113" font-size="12" fill="#222">AVX-7</text>
 </svg>
+<figcaption>Hospitalization rates by treatment within each baseline risk group</figcaption>
+</figure>
