@@ -1,5 +1,4 @@
 M1 sp 
-patient_id,sample_date,hospital,age,sex,vaccination_status,comorbidity,baseline_risk,symptom_days,SpO2_pct,CRP_mg_L,PCR_Ct,treatment,hospitalized,died_by_day_30
 NV26-1829,2026-05-23,North Hospital,62,Male,Up to date,No,Moderate,2,93.6,32.7,26.9,Standard care,1,0
 NV26-1384,2026-03-12,North Hospital,33,Female,Up to date,No,Low,6,98.2,7.1,28.0,Standard care,0,0
 NV26-1207,2026-05-13,East Hospital,19,Male,Up to date,No,Low,7,99.3,26.2,32.4,Standard care,0,0
@@ -2399,4 +2398,4 @@ NV26-2079,2026-05-11,West Hospital,18,Female,Not up to date,No,Low,4,97.5,15.0,2
 NV26-0900,2026-05-04,East Hospital,44,Male,Up to date,No,Low,6,96.8,19.1,21.3,Standard care,0,0
 NV26-0137,2026-02-26,North Hospital,69,Female,Not up to date,No,High,1,88.3,62.0,23.4,AVX-7,0,0
 NV26-0097,2026-05-20,North Hospital,77,Female,Up to date,Yes,High,3,90.4,69.9,26.2,AVX-7,1,1
-
+NV26-1506,2026-04-19,West Hospital,18,Male,Up to date,No,Low,8,96.8,28.2,27.2,Standard care,0,0
